@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Dashboard Modal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<button class="open-btn">Launch AI Dashboard</button>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    
+    <div class="dashboard-header">
+      <h2>AI Control Center</h2>
+      <button class="close-btn">&times;</button>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="card">
+        <h3>Neural Status</h3>
+        <p>Active & Learning</p>
+      </div>
+      <div class="card">
+        <h3>Data Streams</h3>
+        <p>124 Connected Nodes</p>
+      </div>
+      <div class="card">
+        <h3>Security</h3>
+        <p>Encrypted Protocol Enabled</p>
+      </div>
+      <div class="card">
+        <h3>Performance</h3>
+        <p>98% Efficiency</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+const modal = document.getElementById("modal");
+const openBtn = document.querySelector(".open-btn");
+const closeBtn = document.querySelector(".close-btn");
+
+openBtn.addEventListener("click",()=>{
+  modal.classList.add("active");
+});
+
+closeBtn.addEventListener("click",()=>{
+  modal.classList.remove("active");
+});
+
+modal.addEventListener("click",(e)=>{
+  if(e.target === modal){
+    modal.classList.remove("active");
+  }
+});
+</script>
+
+</body>
+</html>
+
+
